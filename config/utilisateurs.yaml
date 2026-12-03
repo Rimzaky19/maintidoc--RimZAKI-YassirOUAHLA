@@ -1,0 +1,44 @@
+# Configuration des utilisateurs et groupes RBAC MaintiDoc
+utilisateurs:
+  karim_pv:
+    nom: "Karim Benali"
+    role: "Technicien Maintenance Photovoltaïque"
+    groupes:
+      - "techniciens_solaires"
+    actif: true
+
+  sarah_bess:
+    nom: "Sarah Mansouri"
+    role: "Technicienne Stockage Batterie BESS"
+    groupes:
+      - "techniciens_bess"
+    actif: true
+
+  nadia_resp:
+    nom: "Nadia El Amrani"
+    role: "Responsable Exploitation & Sécurité"
+    groupes:
+      - "responsables"
+    actif: true
+
+  admin_hse:
+    nom: "Marc Dupont"
+    role: "Superviseur Général HSE"
+    groupes:
+      - "responsables"
+      - "techniciens_solaires"
+      - "techniciens_bess"
+    actif: true
+
+  stagiaire_externe:
+    nom: "Lucas Martin"
+    role: "Stagiaire Visiteur (Non habilité)"
+    groupes: []
+    actif: true
+
+  compte_desactive:
+    nom: "Ancien Prestataire"
+    role: "Ex-Technicien"
+    groupes:
+      - "techniciens_solaires"
+    actif: false

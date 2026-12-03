@@ -1,0 +1,58 @@
+﻿
+=================================================================
+ 1. RECHERCHE TEXTUELLE : 'Quel calibre pour le remplacement des fusibles gPV ?'
+=================================================================
+ 1. [TEXTE] proc_remplacement_fusible_pv_v1 (proc_remplacement_fusible_pv_v1_chunk_03) | Score=0.7821 | Source=textuelle
+    Titre: Procédure Remplacement Fusibles gPV v1 | Équipement: OND-PV-100K-01 | Accès: ['techniciens_solaires']
+    Extrait: 3. PROCÉDURES ET MAINTENANCE : | Pour le remplacement des fusibles gPV, veiller à utiliser le calibre homologué (25A). L'équilibrage de...
+ 2. [TEXTE] proc_remplacement_fusible_pv_v2 (proc_remplacement_fusible_pv_v2_chunk_03) | Score=0.7801 | Source=textuelle
+    Titre: Procédure Remplacement Fusibles gPV v2 | Équipement: OND-PV-100K-01 | Accès: ['techniciens_solaires']
+    Extrait: 3. PROCÉDURES ET MAINTENANCE : | Pour le remplacement des fusibles gPV, veiller à utiliser le calibre homologué (25A). L'équilibrage de...
+ 3. [TEXTE] manual_inverter_pv_en (manual_inverter_pv_en_chunk_03) | Score=0.7259 | Source=textuelle
+    Titre: Solar Inverter Technical Manual EN | Équipement: OND-PV-100K-01 | Accès: ['techniciens_solaires', 'responsables']
+    Extrait: 3. PROCÉDURES ET MAINTENANCE : | Pour le remplacement des fusibles gPV, veiller à utiliser le calibre homologué (25A). L'équilibrage de...
+
+=================================================================
+ 2. RECHERCHE VISUELLE : 'voyant rouge système armé extinction incendie'
+=================================================================
+ 1. [IMAGE] photo_extincteur_automatique_bess (photo_extincteur_automatique_bess_chunk_02) | Score=0.5931 | Source=visuelle
+    Titre: Photo Système Extinction Novec BESS | Équipement: BESS-CONT-01 | Accès: ['techniciens_bess', 'responsables']
+    Extrait: 2. VOYANTS ET COMMANDES EN FAÇADE : | - Voyant LED Rouge à gauche : 'SYSTEM ARMED' (système d'extinction automatique armé / actif). | -...
+ 2. [IMAGE] photo_extincteur_automatique_bess (photo_extincteur_automatique_bess_chunk_00) | Score=0.448 | Source=visuelle
+    Titre: Photo Système Extinction Novec BESS | Équipement: BESS-CONT-01 | Accès: ['techniciens_bess', 'responsables']
+    Extrait: DOCUMENT IMAGE: PHOTO COMMUTATEUR SYSTÈME EXTINCTION INCENDIE BESS | Equipement ID: BESS-CONT-01 | Famille: stockage_bess | Version: 20...
+ 3. [IMAGE] photo_extincteur_automatique_bess (photo_extincteur_automatique_bess_chunk_03) | Score=0.3181 | Source=visuelle
+    Titre: Photo Système Extinction Novec BESS | Équipement: BESS-CONT-01 | Accès: ['techniciens_bess', 'responsables']
+    Extrait: tème d'extinction Novec 1230 en mode maintenance avant intervention dans le conteneur BESS.
+
+=================================================================
+ 3. RECHERCHE PAR PHOTO : 'coffret de jonction .jpg' + question fusibles
+=================================================================
+ 1. [IMAGE] photo_coffret_jonction_pv (photo_coffret_jonction_pv_chunk_04) | Score=1.5245 | Source=photo
+    Titre: Photo Coffret Jonction DC | Équipement: OND-PV-100K-01 | Accès: ['techniciens_solaires']
+    Extrait: batterie de 6 porte-fusibles DC noirs (pour fusibles gPV 25A) protégeant les chaînes (strings) photovoltaïques. | - Rangée inférieure :...
+ 2. [TEXTE] proc_remplacement_fusible_pv_v1 (proc_remplacement_fusible_pv_v1_chunk_00) | Score=0.7244 | Source=photo
+    Titre: Procédure Remplacement Fusibles gPV v1 | Équipement: OND-PV-100K-01 | Accès: ['techniciens_solaires']
+    Extrait: DOCUMENT OFFICIEL: PROCÉDURE REMPLACEMENT FUSIBLES GPV V1 | Equipement ID: OND-PV-100K-01 | Famille: onduleurs_solaires | Version: v1.0...
+ 3. [TEXTE] proc_diagnostic_isolement_pv (proc_diagnostic_isolement_pv_chunk_03) | Score=0.7127 | Source=photo
+    Titre: Procédure Recherche Défaut Isolement | Équipement: OND-PV-100K-01 | Accès: ['techniciens_solaires']
+    Extrait: 3. PROCÉDURES ET MAINTENANCE : | Pour le remplacement des fusibles gPV, veiller à utiliser le calibre homologué (25A). L'équilibrage de...
+ 4. [TEXTE] schema_electrique_champ_pv (schema_electrique_champ_pv_chunk_03) | Score=0.7087 | Source=photo
+    Titre: Schéma Unifilaire Champ PV | Équipement: OND-PV-100K-01 | Accès: ['techniciens_solaires', 'responsables']
+    Extrait: 3. PROCÉDURES ET MAINTENANCE : | Pour le remplacement des fusibles gPV, veiller à utiliser le calibre homologué (25A). L'équilibrage de...
+
+=================================================================
+ 4. RECHERCHE MULTIMODALE (FUSION RRF Texte + Visuel + Photo)
+=================================================================
+ 1. [TEXTE] proc_equilibrage_cellules_v1 (proc_equilibrage_cellules_v1_chunk_02) | Score=0.6073 | Source=fusion(textuelle+photo)
+    Titre: Procédure Équilibrage Cellules BESS v1 | Équipement: BESS-CONT-01 | Accès: ['techniciens_bess']
+    Extrait: 2. CODES DE DEFAUT ET DIAGNOSTIC : | - Code E-201 : Défaut d'isolement Terre-PV sur le champ solaire. | - Code E-102 : Dysfonctionnemen...
+ 2. [TEXTE] proc_equilibrage_cellules_v2 (proc_equilibrage_cellules_v2_chunk_02) | Score=0.6045 | Source=fusion(textuelle+photo)
+    Titre: Procédure Équilibrage Cellules BESS v2 | Équipement: BESS-CONT-01 | Accès: ['techniciens_bess']
+    Extrait: 2. CODES DE DEFAUT ET DIAGNOSTIC : | - Code E-201 : Défaut d'isolement Terre-PV sur le champ solaire. | - Code E-102 : Dysfonctionnemen...
+ 3. [IMAGE] photo_rack_batterie_defaut (photo_rack_batterie_defaut_chunk_02) | Score=0.4542 | Source=fusion(visuelle+photo)
+    Titre: Photo Rack Batterie Défaut BMS | Équipement: BESS-CONT-01 | Accès: ['techniciens_bess']
+    Extrait: 2. ÉLÉMENTS TECHNIQUES VISIBLES : | - Cellules prismatiques Lithium-Ion à enveloppe bleue assemblées en blocs compacts et maintenues pa...
+ 4. [TEXTE] proc_gestion_thermique_racks (proc_gestion_thermique_racks_chunk_03) | Score=0.3912 | Source=fusion(textuelle)
+    Titre: Procédure Urgence Surchauffe Racks Lithium | Équipement: BESS-CONT-01 | Accès: ['techniciens_bess', 'responsables']
+    Extrait: 3. PROCÉDURES ET MAINTENANCE : | Pour le remplacement des fusibles gPV, veiller à utiliser le calibre homologué (25A). L'équilibrage de...

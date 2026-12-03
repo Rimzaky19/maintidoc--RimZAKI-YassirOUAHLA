@@ -1,0 +1,22 @@
+========================================================================
+MAINTIDOC — LIVRABLE 2 (L2) : LIEN DÉPÔT GITHUB & TAG
+========================================================================
+
+Équipe        : Yassir Ouahla & Rim Zaki (Yassir_Ouahla_Rim_Zaki)
+Projet        : MaintiDoc (RAG Multimodal & Contrôle d'Accès — Solaire PV & BESS)
+Livrable      : L2 (Ingestion, Indexation Qdrant, Recherche Multimodale, RBAC, Évaluation, Veille RAG)
+Lien GitHub   : https://github.com/Rimzaky19/maintidoc--RimZAKI-YassirOUAHLA.git
+Tag associé   : v0.2-L2
+Lien direct   : https://github.com/Rimzaky19/maintidoc--RimZAKI-YassirOUAHLA/releases/tag/v0.2-L2
+
+------------------------------------------------------------------------
+Commandes Git pour pousser la version L2 et publier le tag v0.2-L2 :
+------------------------------------------------------------------------
+git init
+git remote add origin https://github.com/Rimzaky19/maintidoc--RimZAKI-YassirOUAHLA.git
+git add .
+git commit -m "L2: Ingestion, Indexation Qdrant, Recherche Multimodale RRF, RBAC, Evaluation 20Q & Veille RAG"
+git branch -M main
+git push -u origin main
+git tag -a v0.2-L2 -m "Livrable 2 MaintiDoc - Equipe Yassir_Ouahla_Rim_Zaki"
+git push origin v0.2-L2

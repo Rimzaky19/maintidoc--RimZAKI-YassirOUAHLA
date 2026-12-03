@@ -1,0 +1,41 @@
+﻿=========================================================================================================
+         ÉVALUATION SUR 20 QUESTIONS (RECALL@5 & MRR@10) : TEXTE SEUL vs TEXTE + IMAGES                  
+=========================================================================================================
+ID   | Catégorie        | Texte Seul (Recall@5 | RR@10 | Rang)     | Texte + Images (Recall@5 | RR@10 | Rang)
+-----------------------------------------------------------------------------------------------------------
+Q01  | texte_pv         | R@5=1.0  | RR@10=1.0  (rang 1)           | R@5=1.0  | RR@10=1.0  (rang 1)          
+Q02  | texte_pv         | R@5=0.5  | RR@10=1.0  (rang 1)           | R@5=0.5  | RR@10=1.0  (rang 1)          
+Q03  | texte_pv         | R@5=1.0  | RR@10=1.0  (rang 1)           | R@5=1.0  | RR@10=1.0  (rang 1)          
+Q04  | texte_pv         | R@5=0.5  | RR@10=1.0  (rang 1)           | R@5=0.5  | RR@10=1.0  (rang 1)          
+Q05  | texte_pv         | R@5=1.0  | RR@10=1.0  (rang 1)           | R@5=1.0  | RR@10=1.0  (rang 1)          
+Q06  | texte_pv         | R@5=1.0  | RR@10=1.0  (rang 1)           | R@5=1.0  | RR@10=1.0  (rang 1)          
+Q07  | texte_bess       | R@5=1.0  | RR@10=1.0  (rang 1)           | R@5=1.0  | RR@10=1.0  (rang 1)          
+Q08  | texte_bess       | R@5=1.0  | RR@10=1.0  (rang 1)           | R@5=1.0  | RR@10=1.0  (rang 1)          
+Q09  | texte_bess       | R@5=1.0  | RR@10=1.0  (rang 1)           | R@5=1.0  | RR@10=1.0  (rang 1)          
+Q10  | texte_pv         | R@5=1.0  | RR@10=1.0  (rang 1)           | R@5=1.0  | RR@10=1.0  (rang 1)          
+Q11  | texte_bess       | R@5=1.0  | RR@10=1.0  (rang 1)           | R@5=1.0  | RR@10=1.0  (rang 1)          
+Q12  | texte_bess       | R@5=1.0  | RR@10=1.0  (rang 1)           | R@5=1.0  | RR@10=1.0  (rang 1)          
+Q13  | visuel_pv        | R@5=0.0  | RR@10=0.0  (non trouvé)       | R@5=1.0  | RR@10=1.0  (rang 1)          
+Q14  | visuel_bess      | R@5=0.0  | RR@10=0.0  (non trouvé)       | R@5=1.0  | RR@10=1.0  (rang 1)          
+Q15  | visuel_bess      | R@5=0.0  | RR@10=0.0  (non trouvé)       | R@5=1.0  | RR@10=1.0  (rang 1)          
+Q16  | visuel_pv        | R@5=0.0  | RR@10=0.0  (non trouvé)       | R@5=1.0  | RR@10=1.0  (rang 1)          
+Q17  | visuel_bess      | R@5=0.0  | RR@10=0.0  (non trouvé)       | R@5=1.0  | RR@10=1.0  (rang 1)          
+Q18  | visuel_pv        | R@5=0.0  | RR@10=0.0  (non trouvé)       | R@5=1.0  | RR@10=1.0  (rang 1)          
+Q19  | multimodal_photo | R@5=0.6667 | RR@10=1.0  (rang 1)         | R@5=1.0  | RR@10=1.0  (rang 1)          
+Q20  | multimodal_photo | R@5=0.0  | RR@10=0.125 (rang 8)          | R@5=0.6667 | RR@10=1.0  (rang 1)        
+
+=========================================================================================================
+                            RÉSULTATS GLOBAUX : RECALL@5 ET MRR@10                                       
+=========================================================================================================
+ ► Recherche Texte Seul (PDF) :
+   - Recall@5 (proportionnel) : 0.5833 (58.3%) | Hit@5 (au moins 1 doc) : 65.0%
+   - MRR@10                   : 0.6562 (Hit@1 : 65.0%)
+   - Recall@5 Questions Texte : 91.7% | Recall@5 Questions Visuelles : 8.3%
+   - Mots-clés exacts trouvés : 70.0% | Latence moyenne : 12.14 ms
+ ► Recherche Texte + Images (Multimodale RRF) :
+   - Recall@5 (proportionnel) : 0.9333 (93.3%) | Hit@5 (au moins 1 doc) : 100.0%
+   - MRR@10                   : 1.0 (Hit@1 : 100.0%)
+   - Recall@5 Questions Texte : 91.7% | Recall@5 Questions Visuelles : 95.8%
+   - Mots-clés exacts trouvés : 100.0% | Latence moyenne : 23.2 ms
+=========================================================================================================
+ Fichier CSV mis à jour : eval\benchmark_outils.csv

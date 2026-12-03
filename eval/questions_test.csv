@@ -1,0 +1,21 @@
+question_id,categorie,question,photo_entree,utilisateur,documents_attendus,mots_cles_attendus
+Q01,texte_pv,"Quel calibre de fusible homologué utiliser pour le remplacement des fusibles gPV ?",,karim_pv,proc_remplacement_fusible_pv_v1;proc_remplacement_fusible_pv_v2,25A
+Q02,texte_pv,"Que signifie le code défaut E-201 sur le champ solaire dans la procédure de recherche défaut d'isolement ?",,karim_pv,proc_diagnostic_isolement_pv;codes_alarme_onduleur_pv,isolement
+Q03,texte_pv,"Quelle est la signification du code E-102 dans le guide des codes alarmes onduleurs PV ?",,karim_pv,codes_alarme_onduleur_pv;guide_depannage_rapide_pv,MPPT
+Q04,texte_pv,"Quels équipements de protection sont obligatoires dans la fiche sécurité haute tension DC 1500V ?",,karim_pv,fiche_securite_haute_tension_dc;manuel_onduleur_pv_100k,EPI
+Q05,texte_pv,"Quel est l'identifiant d'équipement indiqué dans le manuel service onduleur 50kW ?",,karim_pv,manuel_onduleur_pv_50k,OND-PV-050K-02
+Q06,texte_pv,"Quelle est la version du document schéma unifilaire champ PV ?",,karim_pv,schema_electrique_champ_pv,v1.1
+Q07,texte_bess,"Quelle action immédiate effectuer en cas d'alarme BMS-405 surchauffe critique des racks lithium >45°C ?",,sarah_bess,proc_gestion_thermique_racks;codes_alarme_bms_bess,groupe froid
+Q08,texte_bess,"Quel delta de tension maximal maintenir dans la procédure d'équilibrage des cellules BESS ?",,sarah_bess,proc_equilibrage_cellules_v1;proc_equilibrage_cellules_v2,10mV
+Q09,texte_bess,"Quel agent extincteur est spécifié dans les consignes d'extinction incendie BESS ?",,sarah_bess,proc_extinction_incendie_bess,NOVEC 1230
+Q10,texte_pv,"Quel document réservé aux responsables décrit la fiche réglage injection réseau VDE ?",,nadia_resp,fiche_reglage_parametres_grid,VDE
+Q11,texte_bess,"Quelle est la version de la checklist maintenance groupe froid chiller BESS ?",,sarah_bess,fiche_controle_annuel_chiller_bess,v1.1
+Q12,texte_bess,"Quel document destiné aux responsables décrit la procédure recyclage modules lithium ?",,nadia_resp,proc_recyclage_modules_lithium,RECYCLAGE
+Q13,visuel_pv,"Combien de porte-fusibles DC noirs sont visibles à l'intérieur sur la photo du coffret de jonction photovoltaïque ?",,karim_pv,photo_coffret_jonction_pv,6 porte-fusibles
+Q14,visuel_bess,"Quels voyants LED et inscriptions figurent sur la photo du boîtier MAINTENANCE SWITCH du système d'extinction incendie BESS ?",,sarah_bess,photo_extincteur_automatique_bess,SYSTEM ARMED
+Q15,visuel_bess,"Quelles jauges de capacité et icônes sont affichées sur la photo de l'écran LCD de contrôle BESS ?",,sarah_bess,photo_ecran_bess_surchauffe,LOAD CAPACITY
+Q16,visuel_pv,"Que montre la photo Solar Inverter Control Boards des cartes électroniques et du bornier MPPT de l'onduleur 50kW ?",,karim_pv,photo_panneau_mppt_ond_b,Solar Inverter Control Boards
+Q17,visuel_bess,"De quelle couleur sont les cellules prismatiques Lithium-Ion et les busbars sur la photo des racks de batterie BESS ?",,sarah_bess,photo_rack_batterie_defaut,bleue
+Q18,visuel_pv,"Sur la photo du voyant défaut de l'onduleur A, quel élément visuel lumineux est observé ?",,karim_pv,photo_voyant_defaut_ond_a,LED Rouge
+Q19,multimodal_photo,"À partir de cette photo du coffret de jonction ouvert, quel calibre homologué de fusibles gPV faut-il utiliser ?",coffret de jonction .jpg,karim_pv,photo_coffret_jonction_pv;proc_remplacement_fusible_pv_v1;proc_remplacement_fusible_pv_v2,25A
+Q20,multimodal_photo,"À partir de cette photo des modules de batteries Lithium-Ion et câbles BMS, quel delta de tension maximal maintenir ?",rack batterie.jpg,sarah_bess,photo_rack_batterie_defaut;proc_equilibrage_cellules_v1;proc_equilibrage_cellules_v2,10mV

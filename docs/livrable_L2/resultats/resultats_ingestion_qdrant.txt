@@ -1,0 +1,30 @@
+﻿=================================================================
+           PIPELINE D'INGESTION MAINTIDOC TERMINÉ                
+=================================================================
+ - Inventaire lu          : corpus\inventaire.csv
+ - PDFs texte extraits    : 27
+ - PDFs scannés (OCR)     : 2
+ - Images (OCR / VLM)     : 6
+ - Total documents traités: 35
+ - Total chunks générés   : 139
+ - Fichier exporté        : corpus\chunks_ingeres.json
+=================================================================
+
+=================================================================
+           INDEXATION QDRANT (TEXTE & IMAGES) TERMINÉE           
+=================================================================
+ - Collection Qdrant      : maintidoc_documents
+ - Dimension vecteurs     : 384 (Distance: Cosine)
+ - Points TEXTE indexés   : 117 chunks (PDF texte & scannés)
+ - Points IMAGE indexés   : 22 images (VLM & OCR)
+ - Total points indexés   : 139
+ - Statut Qdrant          : Mode local persistant (corpus\qdrant_index.json)
+=================================================================
+
+--- Vérification rapide de l'index Qdrant ---
+ [Test Recherche TEXTE] Score=0.9782 | Doc=proc_remplacement_fusible_pv_v1 | Chunk=proc_remplacement_fusible_pv_v1_chunk_03
+   -> Extrait : 3. PROCÉDURES ET MAINTENANCE :
+Pour le remplacement des fusibles gPV, veiller à utiliser le calibre homologué (25A). L'équilibrage des cellules de batterie doit maintenir un delta de tension maximal de 10mV.
+
+ [Test Recherche IMAGE] Score=0.3279 | Doc=photo_coffret_jonction_pv (documents/images/coffret de jonction .jpg)
+   -> Titre : Photo Coffret Jonction DC

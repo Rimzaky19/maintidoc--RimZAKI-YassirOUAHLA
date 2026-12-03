@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Variables d'environnement et secrets
+.env
+
+# Données locales Docker Qdrant
+qdrant_data/
+
+# Archives de livrables
+*.zip
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
